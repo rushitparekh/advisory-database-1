@@ -1,5 +1,5 @@
 id: PYSEC-2024-6
-modified: 2024-01-19T22:21:07.454006Z
+modified: 2026-12-30T23:50:54Z
 published: 2024-01-11T03:15:00Z
 aliases:
 - CVE-2024-22194
@@ -37,10 +37,10 @@ affected:
     repo: https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID
   - type: ECOSYSTEM
     events:
-    - introduced: "0"
+    - introduced: 0.4.0
+    - fixed: 0.5.0
   versions:
   - 0.4.0
-  - 0.5.0
 severity:
 - type: CVSS_V3
   score: CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N
